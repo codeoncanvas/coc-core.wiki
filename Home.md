@@ -1,6 +1,6 @@
 # Code on Canvas - Core
 
-This lib is a prerequisite for other Code on Canvas libs:
+This lib is a prerequisite for other Code on Canvas libs for OpenFrameworks and Cinder:
 
 |Code on Canvas lib   	 	 	 	 	 	 	|OF   	|Cinder |
 |---	 	 	 	 	 	 	 	 	|---	|---	|
