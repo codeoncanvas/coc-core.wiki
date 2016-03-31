@@ -10,5 +10,5 @@ This lib is a prerequisite for other Code on Canvas libs for OpenFrameworks and 
 |[coc-stencil](https://github.com/codeoncanvas/coc-stencil)     	|   x	|   x	|
 |[coc-gui](https://github.com/codeoncanvas/coc-gui)     	        |    	|   x	|
 |[coc-fbowrapper](https://github.com/codeoncanvas/coc-fbowrapper)     	|    	|   x	|
-
+|[coc-flycapture](https://github.com/codeoncanvas/coc-flycapture)     	|    	|   x	|
 
